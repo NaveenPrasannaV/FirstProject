@@ -1,2 +1,0 @@
-username = nav525
-password = Pas@123
